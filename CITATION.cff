@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the accompanying manuscript."
+title: "FA-DiffSM: Fabrication-Aware Differentiable Scattering-Matrix Inverse Design of Adaptive VO2-Based Optical Metamaterials"
+authors:
+  - family-names: "Makhlouf"
+    given-names: "Sabir"
+    affiliation: "LMSSEF Laboratory, University of Larbi Ben M'hidi, Oum El Bouaghi, Algeria"
+    email: "sabir.makhlouf@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: "MIT"
+keywords:
+  - differentiable photonics
+  - scattering matrix
+  - vanadium dioxide
+  - infrared stealth
+  - radiative cooling
+  - inverse design

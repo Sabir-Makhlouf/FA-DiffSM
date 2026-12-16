@@ -1,0 +1,22 @@
+{
+  "Energy_Conservation_TE": 1.3322676295501878e-15,
+  "Energy_Conservation_TM": 1.3322676295501878e-15,
+  "Field_Dissipation_Check": 3.7105125004766037e-06,
+  "Device_A_VO2_Stack": "Ge(143.7nm) / MgF2(807.4nm) / VO2(36.4nm) / Ge(248.8nm) / MgF2(561.4nm) / ZnS(190.1nm)",
+  "Device_A_Metrics": {
+    "e_3-5_Cold": 0.01,
+    "e_8-14_Cold": 0.024,
+    "e_3-5_Hot": 0.02,
+    "e_8-14_Hot": 0.982,
+    "Delta_e_LWIR": 0.958,
+    "Yield_5pct_%": 100.0,
+    "Yield_10pct_%": 100.0
+  },
+  "Device_B_Static_Stack": "Cr(4.5nm) / TiO2(53.0nm) / Ge(157.0nm) / MgF2(735.8nm) / Ge(377.2nm) / MgF2(1134.4nm) / SiO2(268.3nm) / Ge(68.3nm)",
+  "Device_B_Metrics": {
+    "e_3-5": 0.11,
+    "e_5-8": 0.701,
+    "e_8-14": 0.209
+  },
+  "Total_Runtime_min": 4.28
+}

@@ -1,0 +1,6 @@
+Method,sigma_0pct,sigma_2pct,sigma_5pct,sigma_8pct,sigma_10pct,sigma_15pct
+FA-DiffSM (Ours),100.0,100.0,100.0,100.0,100.0,99.6
+Naive DiffSM,100.0,100.0,100.0,100.0,100.0,98.8
+Genetic Alg (GA),100.0,100.0,100.0,100.0,99.6,90.7
+PSO,100.0,100.0,100.0,99.3,98.1,88.4
+Tandem-NN,0.0,0.0,0.0,0.0,0.0,0.0
